@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Postdoctoral Researcher, <a href='https://www.iitb.ac.in/'>Indian Institute of Technology Bombay</a>
+subtitle: Institute Post Doctoral Fellow, <a href='https://www.iitb.ac.in/'>Indian Institute of Technology Bombay</a>
 
 profile:
   align: right
@@ -26,6 +26,26 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+
+<style>
+  html body {
+    background: #05070f url("{{ '/assets/img/background.jpg' | relative_url }}") center / cover fixed no-repeat !important;
+    color: #e8ecf5;
+  }
+  html body main,
+  html body .container {
+    background: transparent !important;
+  }
+  html body main {
+    background: rgba(6, 9, 20, 0.72) !important;
+    border-radius: 12px;
+    padding: 1rem 1.5rem;
+    color: #e8ecf5;
+  }
+  html body main a { color: #9ec5ff; }
+  html body main h1, html body main h2, html body main h3, html body main p, html body main li { color: #e8ecf5; }
+</style>
+
 Hello! I am Judhajeet Basu, a postdoctoral researcher at the [Indian Institute of Technology, Bombay](https://www.iitb.ac.in/). 
 I completed my PhD from [Indian Institute of Astrophysics](https://www.iiap.res.in/) Bengaluru, and before that, I was an integrated BSc-MSc student in Physics at [IIT Kharagpur](https://www.iitkgp.ac.in/).
 

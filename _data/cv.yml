@@ -1,6 +1,6 @@
 cv:
   name: Judhajeet Basu
-  label: Postdoctoral Researcher
+  label: Institute Post Doctoral Fellow
   email: judhajeet20@gmail.com
   location: Indian Institute of Technology, Bombay, India
   image: ""
@@ -15,7 +15,7 @@ cv:
   sections:
     Experience:
       - company: Indian Institute of Technology Bombay
-        position: Postdoctoral Researcher
+        position: Institute Post Doctoral Fellow
         location: Mumbai, India
         start_date: 2026-08
         end_date: present
